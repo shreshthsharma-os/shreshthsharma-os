@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Shreshth Sharma 👋
 
-<!--
-**shreshthsharma-os/shreshthsharma-os** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Branch: Computer Science
+📅 Year: 1st Year (2025–2029)
+🏫 Institution: Vellore Institute of Technology,Bhopal
 
-Here are some ideas to get you started:
+## About Me
+I have keen interest in programming languages and want to go in deep and contribute to the
+field of technology and artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect with Me
+- 💼 LinkedIn: https://www.linkedin.com/in/shreshth-sharma-38a3882a1/
+- 📊 Kaggle: https://www.kaggle.com/shreshth25bce11231
