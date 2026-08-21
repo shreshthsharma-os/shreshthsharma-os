@@ -1,7 +1,7 @@
 # Hi, I'm Shreshth Sharma 👋
 
-🎓 Branch: Computer Science
-📅 Year: 1st Year (2025–2029)
+🎓 Branch: Computer Science (CSE)
+📅 Year: 2st Year (2025–2029)
 🏫 Institution: Vellore Institute of Technology,Bhopal
 
 ## About Me
